@@ -1,0 +1,32 @@
+{
+    "files.associations": {
+        "*.h": "c",
+        "*.c": "c",
+        "*.S": "gas",
+        "Makefile": "makefile",
+        "*.mk": "makefile"
+    },
+    "C_Cpp.default.compileCommands": "${workspaceFolder}/compile_commands.json",
+    "C_Cpp.default.cStandard": "c17",
+    "C_Cpp.default.intelliSenseMode": "linux-gcc-x64",
+    "C_Cpp.errorSquiggles": "enabled",
+    "C_Cpp.autocomplete": "default",
+    "C_Cpp.intelliSenseEngine": "default",
+    "C_Cpp.enhancedColorization": "enabled",
+    "editor.tabSize": 4,
+    "editor.insertSpaces": true,
+    "files.trimTrailingWhitespace": true,
+    "files.insertFinalNewline": true,
+    "search.exclude": {
+        "**/*.o": true,
+        "**/*.d": true,
+        "**/*.sym": true,
+        "**/*.asm": true,
+        "**/kernel": true,
+        "**/fs.img": true
+    },
+    "files.exclude": {
+        "**/*.o": true,
+        "**/*.d": true
+    }
+}
