@@ -1,0 +1,13 @@
+{
+    "languages": {
+        "C": {
+            "formatter": {
+                "external": {
+                    "command": "clang-format"
+                }
+            },
+            "format_on_save": "on",
+            "tab_size": 4
+        }
+    }
+}
